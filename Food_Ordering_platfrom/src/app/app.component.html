@@ -1,0 +1,13 @@
+<div class="grid-container">
+
+  <app-header (roleChanged)="changeTheRole($event)"></app-header>
+  <nav class="nav-area">
+    <app-sidebar [verticalNav]="verticalNav" [selectedRole]="selectedRole"></app-sidebar>
+  </nav>
+
+  <article class="article-area">
+    <app-content></app-content>
+  </article>
+  <footer class="footer-area">
+    <app-footer></app-footer>
+  </footer>

@@ -1,0 +1,33 @@
+<!-- A container to center the form on the page -->
+<div class="form-container">
+
+    <!-- The main card that holds the form elements -->
+    <div class="form-card">
+
+        <div class="form-header">
+            <h2>Add New Menu Item</h2>
+            <p>Fill out the details below to add an item to the menu.</p>
+        </div>
+        <form #addmenufrom="ngForm" (ngSubmit)="onsubmit(addmenufrom)" class="menu-item-form">
+            <div class="form-group">
+                <label for="name">Item Name</label>
+                <input type="text" ngModel id="name" name="name" class="form-control" placeholder="Jamun" required>
+            </div>
+            <div class="form-group">
+                <label for="price">Price</label>
+                <input type="number" ngModel id="price" name="price" class="form-control" placeholder="200" required>
+            </div>
+            <div class="form-group">
+                <label for="category">Category</label>
+                <input type="text" ngModel id="category" name="category" class="form-control" placeholder="Starter"
+                    required>
+            </div>
+            <div class="form-group-checkbox">
+                <input type="checkbox" ngModel id="available" name="available" class="form-checkbox">
+                <label for="available">Item is Available</label>
+            </div>
+            <button type="submit" class="submit-button">Add Item</button>
+
+        </form>
+    </div>
+</div>

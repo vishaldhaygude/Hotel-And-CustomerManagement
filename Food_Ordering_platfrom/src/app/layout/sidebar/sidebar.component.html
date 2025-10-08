@@ -1,0 +1,5 @@
+<nav class="nav-area">
+  <a *ngFor="let item of verticalNav[selectedRole]" [routerLink]="item.link">
+    <img [src]="item.icon" alt="">
+  </a>
+</nav>

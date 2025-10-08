@@ -1,0 +1,13 @@
+<div class="login-container">
+  <div class="login-card">
+    <h2>Restaurant Login</h2>
+
+    <form #restauraantlogin="ngForm" (ngSubmit)="RestaurantLogin(restauraantlogin)">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="name" placeholder="Enter username" required  ngModel/>
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Enter password" required ngModel />
+      <button type="submit" class="login-btn">Login</button>
+    </form>
+  </div>
+</div>

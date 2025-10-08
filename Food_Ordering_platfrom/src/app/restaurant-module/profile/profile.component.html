@@ -1,0 +1,18 @@
+<div class="profile-container">
+  <div class="profile-card">
+    <!-- Profile Image -->
+    <div class="profile-image">
+      <img src="../../../assets/profilepage.png" alt="Restaurant Profile" />
+    </div>
+
+    <!-- Restaurant Info -->
+    <div class="profile-details">
+      <h2>{{ restaurant.name }}</h2>
+      
+      <p><strong>Restaurant_Id:</strong> {{ restaurant.id }}</p>
+      <p><strong>Address:</strong> {{ restaurant.address }}</p>
+      <p><strong>Phone:</strong> {{ restaurant.phone }}</p>
+      <button class="logout-btn" (click)="logout()">Logout</button>
+    </div>
+  </div>
+</div>

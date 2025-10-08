@@ -1,0 +1,18 @@
+<div class="header-container">
+  <img src="../assets/logo.png" alt="QuickBite">
+</div>
+
+<nav class="horizontal-navbar">
+  <a class="nav-button" (click)="changeTheRole('customer')" routerLink="/customer">
+    <img src="../assets/customers.png" alt="Customer">
+    <span>Customers</span>
+  </a> 
+  <a class="nav-button" (click)="changeTheRole('restaurant')" routerLink="/restaurant">
+    <img src="../assets/restaurant.png" alt="Restaurant">
+    <span>Restaurant</span>
+  </a>
+  <a class="nav-button" (click)="changeTheRole('admin')" routerLink="/admin">
+    <img src="../assets/administrator.png" alt="Admin">
+    <span>Admin</span>
+  </a>
+</nav>

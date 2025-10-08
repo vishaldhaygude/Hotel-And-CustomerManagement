@@ -1,0 +1,37 @@
+.nav-area {
+  grid-area: nav;
+  background-color: #E5E7EB;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.nav-area a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-area a img {
+  height: 10%;
+  padding: 50px auto;
+  width: 140px;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .nav-area {
+    display: flex;
+  }
+  .nav-area a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .nav-area a img {
+    height: 30%;
+    padding: 15px auto;
+    width: 170px;
+    object-fit: contain;
+  }
+}

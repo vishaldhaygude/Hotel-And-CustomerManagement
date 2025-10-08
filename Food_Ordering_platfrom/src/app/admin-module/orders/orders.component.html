@@ -1,0 +1,45 @@
+<div class="table-container" *ngIf="Orderresponse && Orderresponse.length > 0; else noData">
+  <table class="orders-table">
+    <thead>
+      <tr>
+        <th>Order ID</th>
+        <th>Date Created</th>
+        <th>Status</th>
+        <th>Order Items</th>
+        <th>Total Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let order of Orderresponse">
+        <td>#{{ order.id }}</td>
+        <td>{{ order.createdAt | date:'medium' }}</td>
+        <td>{{ order.status }}</td>
+        <td>
+          <ul class="item-list">
+            <li *ngFor="let orderitem of order.orderItems">
+
+              <div class="item-main">
+                <span class="item-name">{{ orderitem.menuItem.name }}</span>
+                <span class="item-quantity">(Qty: {{ orderitem.quantity }})</span>
+              </div>
+              
+              <div class="item-sub">
+                <span class="item-category">{{ orderitem.menuItem.category }}</span> -
+                <span class="item-price">{{ orderitem.price | currency:'INR' }} each</span>
+              </div>
+            </li>
+
+            <li *ngIf="!order.orderItems || order.orderItems.length === 0" class="no-items">
+              No items in this order
+            </li>
+          </ul>
+        </td>
+        <td>{{ order.totalPrice | currency:'INR' }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<ng-template #noData>
+  <p class="no-data">No orders have been placed yet.</p>
+</ng-template>

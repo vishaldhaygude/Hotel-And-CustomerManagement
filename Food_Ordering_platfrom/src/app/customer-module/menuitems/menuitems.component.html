@@ -1,0 +1,30 @@
+<div class="card-container">
+  <div *ngFor="let item of menuitems" class="menu-card">
+
+    <div class="card-header">
+      <h2 class="item-name">{{ item.name }}</h2>
+      <p class="item-category">{{ item.category }}</p>
+    </div>
+
+    <div class="card-body">
+      <p class="item-price">{{ item.price | currency:'INR'}}</p>
+      <div *ngIf="item.available; else unavailable">
+        <span class="status available">Available</span>
+      </div>
+      <ng-template #unavailable>
+        <span class="status unavailable">Unavailable</span>
+      </ng-template>
+    </div>
+
+    <div class="card-footer">
+      <button class="add-to-cart-btn" (click)="AddToCart(item)" [disabled]="!item.available">
+        Add to Cart
+      </button>
+    </div>
+
+  </div>
+
+</div>
+<div *ngIf="!menuitems || menuitems.length === 0" class="no-items-message">
+  <p>No menu items to display at the moment.</p>
+</div>

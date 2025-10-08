@@ -1,0 +1,116 @@
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; 
+  padding: 20px;
+  justify-content: flex-start; 
+}
+
+
+.menu-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 250px; 
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden; 
+}
+
+.menu-card:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+
+.card-header {
+  padding: 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.item-name {
+  font-size: 1.4em;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 5px 0;
+}
+
+.item-category {
+  font-size: 0.9em;
+  color: #888;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+
+.card-body {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-grow: 1; 
+}
+
+.item-price {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 0;
+}
+
+
+.status {
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 0.8em;
+  font-weight: bold;
+  color: #fff;
+}
+
+.status.available {
+  background-color: #27ae60; 
+}
+
+.status.unavailable {
+  background-color: #c0392b; 
+}
+
+
+.card-footer {
+  padding: 15px;
+  background-color: #f9f9f9;
+}
+
+
+.add-to-cart-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.add-to-cart-btn:hover:not(:disabled) {
+  background-color: #2980b9;
+}
+
+
+.add-to-cart-btn:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
+
+
+.no-items-message {
+  text-align: center;
+  padding: 50px;
+  font-size: 1.2em;
+  color: #777;
+}
